@@ -1,6 +1,6 @@
 Welcome to the ATM-SYSTEM-WITH-RMI wiki!
 
-Build a distributed system tha simulate the ATM system(Automated Teller Machine). The system needs a server module, where all accounts are stored. The accounts must have a code, name and balance.
+Build a distributed system that simulate the ATM system(Automated Teller Machine). The system needs a server module, where all accounts are stored. The accounts must have a code, name and balance.
 
 On the client, must have this options:
 
